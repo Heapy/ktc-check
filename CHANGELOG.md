@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- Update the bundled JUnit report parser, fast-xml-parser, to 5.12.1 and actions/upload-artifact to 7.0.2.
+- Verify the action against the Kotlin Toolchain 0.14.1 JVM fixture.
+
 ## 1.1.1
 
 - Add `command-timeout-minutes` to configure the timeout for each CLI command,
