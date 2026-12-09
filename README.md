@@ -80,7 +80,7 @@ toolchain version, and the runner. The toolchain does not support or test all
 targets equally.
 
 With `platforms` set, the action forwards each platform to `kotlin build` and runs
-the built-in `tests` check through `kotlin test --platform ...`. Toolchain 0.13's
+the built-in `tests` check through `kotlin test --platform ...`. Toolchain 0.14.1's
 `kotlin check` does not accept platform selection, so remaining plugin checks run
 separately with the selected modules. For default check selection, the action uses
 `kotlin show checks --format plain` to discover plugin checks before running
