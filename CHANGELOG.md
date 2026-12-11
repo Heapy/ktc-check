@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3
+
+- Exercise JVM platform selection and passing and failing JUnit reports with Kotlin Toolchain 0.15.0.
+
 ## 1.1.2
 
 - Update the bundled JUnit report parser, fast-xml-parser, to 5.12.1 and actions/upload-artifact to 7.0.2.

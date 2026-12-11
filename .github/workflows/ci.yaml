@@ -29,9 +29,9 @@ jobs:
       - run: npm run build
       - name: Verify checked-in bundle
         run: git diff --exit-code -- dist/
-      - uses: Heapy/setup-ktc@e0a603c477110083db0b44f302deb188d4991ea0 # v1.1.0
+      - uses: Heapy/setup-ktc@3ff82d156e51f2a9a5f6d64efe12c3edb7640127 # v1.1.2
         with:
-          version: 0.14.1
+          version: 0.15.0
       - uses: ./
         id: passing
         with:

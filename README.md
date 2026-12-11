@@ -57,8 +57,8 @@ Select the targets supported by each compiler host directly in the action:
     artifact-name: kotlin-reports-linuxX64
 ```
 
-Use the following target names for Kotlin Toolchain 0.14.1, as listed in its
-[supported platforms documentation](https://github.com/JetBrains/kotlin-toolchain/blob/v0.14.1/docs/src/user-guide/multiplatform.md#supported-platforms):
+Use the following target names for Kotlin Toolchain 0.15.0, as listed in its
+[supported platforms documentation](https://github.com/JetBrains/kotlin-toolchain/blob/v0.15.0/docs/src/user-guide/multiplatform.md#supported-platforms):
 
 | Target group | Platform names |
 |---|---|
@@ -80,7 +80,7 @@ toolchain version, and the runner. The toolchain does not support or test all
 targets equally.
 
 With `platforms` set, the action forwards each platform to `kotlin build` and runs
-the built-in `tests` check through `kotlin test --platform ...`. Toolchain 0.14.1's
+the built-in `tests` check through `kotlin test --platform ...`. Toolchain 0.15.0's
 `kotlin check` does not accept platform selection, so remaining plugin checks run
 separately with the selected modules. For default check selection, the action uses
 `kotlin show checks --format plain` to discover plugin checks before running
